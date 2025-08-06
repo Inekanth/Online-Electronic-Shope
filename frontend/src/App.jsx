@@ -2,6 +2,7 @@ import React from 'react'
 import { Routes, Route } from 'react-router-dom'
 import { BrowserRouter as Router } from 'react-router-dom'
 
+
 import Navbar from './Components/Navbar'
 import Home  from './Pages/Home'
 import Footer from './Components/Footer'
